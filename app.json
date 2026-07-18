@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Sawerly",
+    "slug": "sawerly-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#0F0F14"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sawerly.mobile",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Sawerly a besoin de l'appareil photo pour personnaliser vos cadeaux.",
+        "NSPhotoLibraryUsageDescription": "Sawerly a besoin d'accéder à vos photos pour personnaliser vos cadeaux."
+      }
+    },
+    "android": {
+      "package": "com.sawerly.mobile",
+      "permissions": ["CAMERA", "READ_EXTERNAL_STORAGE", "READ_MEDIA_IMAGES"],
+      "adaptiveIcon": {
+        "backgroundColor": "#0F0F14"
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Sawerly a besoin d'accéder à vos photos pour personnaliser vos cadeaux.",
+          "cameraPermission": "Sawerly a besoin de l'appareil photo pour personnaliser vos cadeaux."
+        }
+      ]
+    ],
+    "extra": {
+      "apiUrl": "https://supply-belts-contrary-foster.trycloudflare.com/api"
+    }
+  }
+}
